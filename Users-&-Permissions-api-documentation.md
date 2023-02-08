@@ -3,7 +3,7 @@
 
 ### Register
 
-**POST** `/api/register`
+**POST** `/api/user/register`
 
 ``` json
 {
